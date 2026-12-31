@@ -9,4 +9,4 @@ Built a web application using Python, Flask, and SQL to add, track, and manage d
 - AI-based suggestions to improve daily routine
 
 ## Tech Stack
-Python, Flask, SQL, HTML, CSS
+Python, Flask, SQL
